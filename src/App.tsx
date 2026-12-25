@@ -4,6 +4,7 @@ import { Routes, Route } from "react-router-dom";
 import Header from "./components/headers/Light";
 import Hero from "./components/Hero";
 import Services from "./components/Services";
+import Methodology from "./components/Methodology";
 import Footer from "./components/Footer";
 import ServiceDetail from "./components/ServiceDetail";
 import CaseStudies from "./components/CaseStudies";
@@ -17,6 +18,7 @@ function HomePage() {
     <>
       <Hero />
       <Services />
+      <Methodology />
       <CaseStudies />
     </>
   );
